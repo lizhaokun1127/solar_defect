@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>good-df559385-fe6f-11ed-86dd-5c60ba7633ae_jpg.rf.5406d0250899a24ed400af4209a5c4b1.jpg</filename>
+	<path>good-df559385-fe6f-11ed-86dd-5c60ba7633ae_jpg.rf.5406d0250899a24ed400af4209a5c4b1.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>dust</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>178</xmin>
+			<xmax>393</xmax>
+			<ymin>284</ymin>
+			<ymax>509</ymax>
+		</bndbox>
+	</object>
+</annotation>

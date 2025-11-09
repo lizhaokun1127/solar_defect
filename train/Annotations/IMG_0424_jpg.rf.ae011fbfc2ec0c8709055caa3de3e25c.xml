@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>IMG_0424_jpg.rf.ae011fbfc2ec0c8709055caa3de3e25c.jpg</filename>
+	<path>IMG_0424_jpg.rf.ae011fbfc2ec0c8709055caa3de3e25c.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>clean</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>193</xmin>
+			<xmax>467</xmax>
+			<ymin>126</ymin>
+			<ymax>514</ymax>
+		</bndbox>
+	</object>
+</annotation>

@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>Rusak826_jpg.rf.24e126c68686d5d6acad8f4e189aaeeb.jpg</filename>
+	<path>Rusak826_jpg.rf.24e126c68686d5d6acad8f4e189aaeeb.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>1280</width>
+		<height>720</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>cracked</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>1043</xmin>
+			<xmax>1281</xmax>
+			<ymin>477</ymin>
+			<ymax>721</ymax>
+		</bndbox>
+	</object>
+</annotation>

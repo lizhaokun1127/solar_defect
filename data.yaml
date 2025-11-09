@@ -1,0 +1,7 @@
+path: D:\YOLO\ultralytics-8.3.163\datasets\solar_defect\data.yaml
+train: D:\YOLO\ultralytics-8.3.163\datasets\solar_defect\train\images
+val: D:\YOLO\ultralytics-8.3.163\datasets\solar_defect\val/images
+test: D:\YOLO\ultralytics-8.3.163\datasets\solar_defect\test/images
+
+nc: 4
+names: ['bird_drop', 'clean', 'cracked', 'dust']

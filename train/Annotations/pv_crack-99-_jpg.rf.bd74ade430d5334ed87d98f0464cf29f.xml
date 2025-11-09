@@ -1,0 +1,37 @@
+<annotation>
+	<folder></folder>
+	<filename>pv_crack-99-_jpg.rf.bd74ade430d5334ed87d98f0464cf29f.jpg</filename>
+	<path>pv_crack-99-_jpg.rf.bd74ade430d5334ed87d98f0464cf29f.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>cracked</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>183</xmin>
+			<xmax>316</xmax>
+			<ymin>39</ymin>
+			<ymax>129</ymax>
+		</bndbox>
+		<polygon>
+			<x1>237.45452880859375</x1>
+			<y1>37.45454614812678</y1>
+			<x2>314.80042047921904</x2>
+			<y2>78.77894030947803</y2>
+			<x3>262.4454436286279</x3>
+			<y3>127.52104339811905</y3>
+			<x4>181.7315279186284</x4>
+			<y4>78.77894030947803</y4>
+		</polygon>
+	</object>
+</annotation>

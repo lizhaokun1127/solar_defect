@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>Physical-57-_jpg.rf.4785b7677a97789f95a900c8d5c09ebf.jpg</filename>
+	<path>Physical-57-_jpg.rf.4785b7677a97789f95a900c8d5c09ebf.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>1536</width>
+		<height>2048</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>cracked</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>38</xmin>
+			<xmax>1537</xmax>
+			<ymin>1</ymin>
+			<ymax>2049</ymax>
+		</bndbox>
+	</object>
+</annotation>

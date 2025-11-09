@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>Electrical-31-_jpg.rf.6bc89e9bd41a637d57ac2752d746decc.jpg</filename>
+	<path>Electrical-31-_jpg.rf.6bc89e9bd41a637d57ac2752d746decc.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1200</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>cracked</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>337</xmin>
+			<xmax>1921</xmax>
+			<ymin>1</ymin>
+			<ymax>1201</ymax>
+		</bndbox>
+	</object>
+</annotation>

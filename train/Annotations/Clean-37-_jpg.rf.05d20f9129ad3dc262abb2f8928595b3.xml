@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>Clean-37-_jpg.rf.05d20f9129ad3dc262abb2f8928595b3.jpg</filename>
+	<path>Clean-37-_jpg.rf.05d20f9129ad3dc262abb2f8928595b3.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>414</width>
+		<height>353</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>dust</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>132</xmin>
+			<xmax>384</xmax>
+			<ymin>1</ymin>
+			<ymax>342</ymax>
+		</bndbox>
+	</object>
+</annotation>

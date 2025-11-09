@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>cracked-0dafdbd6-fe70-11ed-bc65-5c60ba7633ae_jpg.rf.41b600cd2988f1e64d8a9ffca0dc83d4.jpg</filename>
+	<path>cracked-0dafdbd6-fe70-11ed-bc65-5c60ba7633ae_jpg.rf.41b600cd2988f1e64d8a9ffca0dc83d4.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>clean</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>177</xmin>
+			<xmax>641</xmax>
+			<ymin>142</ymin>
+			<ymax>579</ymax>
+		</bndbox>
+	</object>
+</annotation>

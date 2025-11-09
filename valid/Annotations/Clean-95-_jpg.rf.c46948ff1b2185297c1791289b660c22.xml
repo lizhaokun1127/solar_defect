@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>Clean-95-_jpg.rf.c46948ff1b2185297c1791289b660c22.jpg</filename>
+	<path>Clean-95-_jpg.rf.c46948ff1b2185297c1791289b660c22.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>2048</width>
+		<height>1536</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>clean</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>33</xmin>
+			<xmax>2049</xmax>
+			<ymin>248</ymin>
+			<ymax>1537</ymax>
+		</bndbox>
+	</object>
+</annotation>

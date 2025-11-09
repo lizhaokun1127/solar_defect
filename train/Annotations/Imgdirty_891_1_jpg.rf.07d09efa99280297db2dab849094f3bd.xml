@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>Imgdirty_891_1_jpg.rf.07d09efa99280297db2dab849094f3bd.jpg</filename>
+	<path>Imgdirty_891_1_jpg.rf.07d09efa99280297db2dab849094f3bd.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>480</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>bird_drop</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>67</xmin>
+			<xmax>420</xmax>
+			<ymin>135</ymin>
+			<ymax>418</ymax>
+		</bndbox>
+	</object>
+</annotation>

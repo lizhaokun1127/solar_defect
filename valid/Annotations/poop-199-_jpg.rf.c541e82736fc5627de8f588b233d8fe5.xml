@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>poop-199-_jpg.rf.c541e82736fc5627de8f588b233d8fe5.jpg</filename>
+	<path>poop-199-_jpg.rf.c541e82736fc5627de8f588b233d8fe5.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>480</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>bird_drop</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>161</xmin>
+			<xmax>378</xmax>
+			<ymin>280</ymin>
+			<ymax>441</ymax>
+		</bndbox>
+	</object>
+</annotation>

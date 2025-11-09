@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>Imgdirty_675_1_jpg.rf.b05e2cc94aa890bb1a90f411b5cc6848.jpg</filename>
+	<path>Imgdirty_675_1_jpg.rf.b05e2cc94aa890bb1a90f411b5cc6848.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>dust</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>118</xmin>
+			<xmax>535</xmax>
+			<ymin>98</ymin>
+			<ymax>596</ymax>
+		</bndbox>
+	</object>
+</annotation>

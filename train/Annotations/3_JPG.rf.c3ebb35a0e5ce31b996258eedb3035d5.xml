@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>3_JPG.rf.c3ebb35a0e5ce31b996258eedb3035d5.jpg</filename>
+	<path>3_JPG.rf.c3ebb35a0e5ce31b996258eedb3035d5.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>601</width>
+		<height>794</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>bird_drop</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>11</xmin>
+			<xmax>601</xmax>
+			<ymin>24</ymin>
+			<ymax>795</ymax>
+		</bndbox>
+	</object>
+</annotation>
